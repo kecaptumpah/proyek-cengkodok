@@ -48,7 +48,7 @@
     "metascraper-logo": "^5.49.2",
     "metascraper-logo-favicon": "^5.49.2",
     "metascraper-publisher": "^5.49.2",
-    "metascraper-title": "^5.49.2",
+    "metascraper-title": "^5.49.5",
     "metascraper-url": "^5.49.2",
     "node-fetch": "^3.3.2",
     "react": "^19.1.1",
